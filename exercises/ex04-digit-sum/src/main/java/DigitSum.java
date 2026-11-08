@@ -22,6 +22,13 @@ public class DigitSum {
      */
     public static int digitSum(int n) {
         // TODO: complete
-        return 0;
+        StringBuilder sb = new StringBuilder();
+        sb.append(Math.abs(n));
+        int sum = 0;
+        while (!"".contentEquals(sb)) {
+            sum += Character.getNumericValue(sb.charAt(0));
+            sb.deleteCharAt(0);
+        }
+        return sum;
     }
 }
