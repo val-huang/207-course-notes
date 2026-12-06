@@ -30,7 +30,7 @@ class Car {
 abstract class Vehicle {
   # make : String
   + Vehicle(make : String)
-  + maxSpeed() : int
+  + //maxSpeed() : int//
 }
 
 class ElectricCar {
